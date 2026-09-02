@@ -566,4 +566,8 @@ input {
   .bottom-bar {
     flex-direction: column;
   }
+  .dark-mode {
+    background-color: #121212;
+    color: white;
+}
 }
